@@ -1,0 +1,33 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lost & Found System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Campus Lost & Found</h1>
+
+<div class="buttons">
+    <button onclick="showForm()">Report Lost / Found</button>
+</div>
+
+<div id="formBox" class="box">
+    <input type="text" id="item" placeholder="Item Name">
+    <input type="text" id="location" placeholder="Location">
+    <select id="type">
+        <option>Lost</option>
+        <option>Found</option>
+    </select>
+    <button onclick="addItem()">Submit</button>
+</div>
+
+<h2>Items List</h2>
+<ul id="list"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
